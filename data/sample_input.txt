@@ -1,0 +1,1 @@
+python -m document_search.cli "image pixels" --data data/documents.csv --limit 3
